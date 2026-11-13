@@ -11,9 +11,14 @@ import '../css/header.css';
 import '../css/forms.css';
 import '../css/cookies.css';
 import '../css/footer.css';
+import '../css/sticky-bar.css';
+import '../css/floating-chat.css';
 import '../css/logo.css';
+import '../css/to-top.css';
 
 import './cookies.js';
 import './footer-accordion.js';
 import './header.js';
 import './menu.js';
+import './sticky-bar.js';
+import './to-top.js';
