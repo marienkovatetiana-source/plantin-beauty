@@ -28,6 +28,10 @@ import '../css/cookies.css';
 import '../css/footer.css';
 import '../css/sticky-bar.css';
 import '../css/floating-chat.css';
+import '../css/a11y.css';
+import '../css/radius.css';
+import '../css/type.css';
+import '../css/accent.css';
 import '../css/logo.css';
 import '../css/to-top.css';
 
