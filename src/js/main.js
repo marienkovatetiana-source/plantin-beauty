@@ -8,7 +8,12 @@ import '../css/typography.css';
 import '../css/layout.css';
 import '../css/components.css';
 import '../css/header.css';
+import '../css/forms.css';
+import '../css/cookies.css';
+import '../css/footer.css';
 import '../css/logo.css';
 
+import './cookies.js';
+import './footer-accordion.js';
 import './header.js';
 import './menu.js';
