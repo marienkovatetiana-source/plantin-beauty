@@ -18,6 +18,7 @@ import '../css/visit.css';
 import '../css/faq.css';
 import '../css/category.css';
 import '../css/academy-page.css';
+import '../css/course.css';
 import '../css/forms.css';
 import '../css/apply.css';
 import '../css/cookies.css';
