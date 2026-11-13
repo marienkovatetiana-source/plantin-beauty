@@ -20,6 +20,7 @@ import '../css/category.css';
 import '../css/academy-page.css';
 import '../css/course.css';
 import '../css/policy.css';
+import '../css/notfound.css';
 import '../css/forms.css';
 import '../css/checkout.css';
 import '../css/apply.css';
