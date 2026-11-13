@@ -8,6 +8,7 @@ import '../css/typography.css';
 import '../css/layout.css';
 import '../css/components.css';
 import '../css/header.css';
+import '../css/hero.css';
 import '../css/forms.css';
 import '../css/cookies.css';
 import '../css/footer.css';
