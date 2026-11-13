@@ -11,6 +11,8 @@ import '../css/header.css';
 import '../css/hero.css';
 import '../css/treatments.css';
 import '../css/why-us.css';
+import '../css/work.css';
+import '../css/masters.css';
 import '../css/forms.css';
 import '../css/cookies.css';
 import '../css/footer.css';
@@ -19,6 +21,7 @@ import '../css/floating-chat.css';
 import '../css/logo.css';
 import '../css/to-top.css';
 
+import './carousel.js';
 import './cookies.js';
 import './footer-accordion.js';
 import './header.js';
