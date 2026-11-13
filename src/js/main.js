@@ -18,6 +18,7 @@ import '../css/visit.css';
 import '../css/faq.css';
 import '../css/category.css';
 import '../css/forms.css';
+import '../css/apply.css';
 import '../css/cookies.css';
 import '../css/footer.css';
 import '../css/sticky-bar.css';
@@ -26,6 +27,7 @@ import '../css/logo.css';
 import '../css/to-top.css';
 
 import './carousel.js';
+import './apply.js';
 import './cookies.js';
 import './faq.js';
 import './footer-accordion.js';
