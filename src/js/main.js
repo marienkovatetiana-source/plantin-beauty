@@ -13,6 +13,9 @@ import '../css/treatments.css';
 import '../css/why-us.css';
 import '../css/work.css';
 import '../css/masters.css';
+import '../css/academy.css';
+import '../css/visit.css';
+import '../css/faq.css';
 import '../css/forms.css';
 import '../css/cookies.css';
 import '../css/footer.css';
@@ -23,6 +26,7 @@ import '../css/to-top.css';
 
 import './carousel.js';
 import './cookies.js';
+import './faq.js';
 import './footer-accordion.js';
 import './header.js';
 import './menu.js';
