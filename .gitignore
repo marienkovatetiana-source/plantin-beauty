@@ -1,0 +1,8 @@
+node_modules/
+dist/
+src/images/gen/
+
+*.log
+.env
+.env.*
+.DS_Store
