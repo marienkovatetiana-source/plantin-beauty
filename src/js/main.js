@@ -10,6 +10,7 @@ import '../css/components.css';
 import '../css/header.css';
 import '../css/hero.css';
 import '../css/treatments.css';
+import '../css/why-us.css';
 import '../css/forms.css';
 import '../css/cookies.css';
 import '../css/footer.css';
