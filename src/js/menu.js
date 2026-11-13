@@ -76,7 +76,7 @@
   });
 
   menu.addEventListener('click', function (e) {
-    var a = e.target.closest('a[href^="#"]');
+    var a = e.target.closest('a[href]');
     if (a && a.getAttribute('href') !== '#') closeMenu(false);
   });
 
