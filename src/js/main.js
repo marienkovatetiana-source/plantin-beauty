@@ -34,6 +34,8 @@ import '../css/type.css';
 import '../css/accent.css';
 import '../css/logo.css';
 import '../css/to-top.css';
+import '../css/photo-motion.css';
+import '../css/motion.css';
 
 import './carousel.js';
 import './apply.js';
@@ -43,6 +45,8 @@ import './faq.js';
 import './footer-accordion.js';
 import './header.js';
 import './menu.js';
+import './reveal.js';
 import './sticky-bar.js';
 import './to-top.js';
+import './photo-motion.js';
 import './tabs.js';
