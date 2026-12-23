@@ -3,7 +3,7 @@
 /* ───────── Intro ───────── */
 .plate-hero { position: relative; background: var(--bg-page); padding: var(--spacing-8) var(--spacing-4) var(--spacing-12); }
 .plate-hero__plate { display: flex; flex-direction: column; gap: var(--spacing-3); padding: var(--spacing-6) var(--spacing-5); background: var(--bg-surface); box-shadow: var(--shadow-plate); }
-.plate-hero__eyebrow { color: var(--text-tertiary); font-size: 14px; font-weight: 700; }
+.plate-hero__eyebrow { color: var(--text-accent); font-size: 14px; font-weight: 700; }
 .plate-hero__cta { display: flex; flex-direction: column; gap: var(--spacing-3); padding-top: var(--spacing-2); }
 .plate-hero__cta .btn { width: 100%; }
 .plate-hero__link { padding-block: var(--spacing-3) 0; }

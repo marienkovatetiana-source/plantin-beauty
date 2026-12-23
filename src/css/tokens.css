@@ -1,39 +1,53 @@
 /* Design tokens */
 :root {
-  --bg-page: #ffffff;
-  --bg-surface: #ffffff;
-  --bg-muted: #ced4da;
-  --bg-placeholder: #dde1e5;
-  --bg-inverse: #2f3a5c;
+  /* Palette: every colour is written here once. Stylesheets use the roles below. */
+  --white: #ffffff;
+  --navy-900: #001965;
+  --blue-600: #4e67bc;
+  --blue-400: #8da4ef;
+  --blue-200: #b9c6f5;
+  --blue-50: #f4f9ff;
+  --ink-900: #263241;
+  --ink-700: #2f3a5c;
+  --ink-600: #4e5774;
+  --gray-500: #6e7b88;
+  --gray-200: #ced4da;
+  --coral-500: #ff5c5c;
+  --red-700: #b02a2a;
 
-  --text-primary: #263241;
-  --text-secondary: #4e5774;
-  --text-tertiary: #4e67bc;
-  --text-on-inverse: #ffffff;
-  --text-on-inverse-muted: #b9c6f5;
-  --text-accent: #4e67bc;
+  /* Roles: what a colour is for */
+  --bg-page: var(--white);
+  --bg-surface: var(--white);
+  --bg-muted: var(--gray-200);
+  --bg-placeholder: var(--gray-200);
+  --bg-inverse: var(--ink-700);
+  --bg-overlay: rgba(23, 26, 31, 0.5);
 
-  --border-subtle: #f4f9ff;
-  --border-control: #4e67bc;
-  --border-default: #6e7b88;
-  --border-strong: #001965;
-  --gray-500: rgba(141, 164, 239, 0.55);
-  --gray-700: rgba(141, 164, 239, 0.3);
+  --text-primary: var(--ink-900);
+  --text-secondary: var(--ink-600);
+  --text-accent: var(--blue-600);
+  --text-on-inverse: var(--white);
+  --text-on-inverse-muted: var(--blue-200);
 
-  --action-primary: #001965;
-  --action-primary-hover: #001965;
-  --action-primary-pressed: #001965;
+  --border-subtle: var(--blue-50);
+  --border-control: var(--blue-600);
+  --border-default: var(--gray-500);
+  --border-strong: var(--navy-900);
+  --line-accent: color-mix(in srgb, var(--blue-400) 55%, transparent);
+  --line-accent-soft: color-mix(in srgb, var(--blue-400) 30%, transparent);
 
-  --decor-slab: #8da4ef;
-  --decor-slab-light: #f4f9ff;
-  --decor-slab-soft: #b9c6f5;
-  --decor-slab-on-dark: #4e67bc;
-  --accent-spark: #FF5C5C;
+  --action-primary: var(--navy-900);
+
+  --decor-slab: var(--blue-400);
+  --decor-slab-light: var(--blue-50);
+  --decor-slab-soft: var(--blue-200);
+  --decor-slab-on-dark: var(--blue-600);
+  --accent-spark: var(--coral-500);
   --hero-slab: var(--decor-slab);
-  --accent-deep: #001965;
+  --accent-deep: var(--navy-900);
 
-  --focus-ring: #001965;
-  --feedback-error: #b02a2a;
+  --focus-ring: var(--navy-900);
+  --feedback-error: var(--red-700);
 
   --spacing-1: 4px;
   --spacing-2: 8px;

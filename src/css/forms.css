@@ -11,7 +11,7 @@
 .field__input::placeholder { font-weight: 400; color: var(--text-secondary); opacity: 1; }
 @media (hover: hover) { .field__input:hover { border-color: var(--border-strong); } }
 .field__input:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
-.field__help { font-size: 13px; line-height: 1.4; color: var(--text-tertiary); }
+.field__help { font-size: 13px; line-height: 1.4; color: var(--text-accent); }
 .field__error { display: none; font-size: 13px; line-height: 1.4; color: var(--feedback-error); }
 .field.is-invalid .field__input { border: 2px solid var(--feedback-error); padding: 11px 15px; }
 .field.is-invalid .field__error { display: block; }
@@ -35,7 +35,7 @@
 .check__input { position: absolute; opacity: 0; width: 20px; height: 20px; margin: 0; }
 .check__box { position: relative; flex: none; width: 20px; height: 20px; margin-top: 1px; background: var(--bg-page); border: 1.5px solid var(--border-strong); }
 .check__input:checked + .check__box { background: var(--action-primary); }
-.check__input:checked + .check__box::after { content: ""; position: absolute; left: 5px; top: 1px; width: 6px; height: 11px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.check__input:checked + .check__box::after { content: ""; position: absolute; left: 5px; top: 1px; width: 6px; height: 11px; border: solid var(--text-on-inverse); border-width: 0 2px 2px 0; transform: rotate(45deg); }
 .check__input:focus-visible + .check__box { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
 .check__text { font-size: 14px; line-height: 1.45; color: var(--text-primary); }
 

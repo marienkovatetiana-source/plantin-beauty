@@ -31,11 +31,11 @@
   margin: -64px var(--spacing-4) 0; padding: var(--spacing-6) var(--spacing-5);
   background: var(--bg-page); box-shadow: var(--shadow-plate);
 }
-.cat-hero__crumbs { display: flex; gap: 0.6em; color: var(--text-tertiary); white-space: pre; }
+.cat-hero__crumbs { display: flex; gap: 0.6em; color: var(--text-accent); white-space: pre; }
 @media (hover: hover) { .cat-hero__crumbs a:hover { color: var(--text-primary); } }
 .cat-hero__title { font-family: var(--font-display); font-weight: 400; font-size: 36px; line-height: 1.15; letter-spacing: 0.05em; text-transform: uppercase; }
 .cat-hero__lead { font-size: 16px; line-height: 1.5; color: var(--text-secondary); font-weight: 500; }
-.cat-hero__facts { display: flex; flex-wrap: wrap; column-gap: 0.5em; font-size: 14px; line-height: 1.45; color: var(--text-tertiary); }
+.cat-hero__facts { display: flex; flex-wrap: wrap; column-gap: 0.5em; font-size: 14px; line-height: 1.45; color: var(--text-accent); }
 .cat-hero__cta { display: flex; flex-wrap: wrap; gap: var(--spacing-3); width: 100%; }
 .cat-hero__cta .btn { flex: 0 0 auto; min-width: 0; }
 .price-row__desc { font-weight: 500; }

@@ -1,7 +1,7 @@
 /* Course application */
 .apply { position: fixed; inset: 0; z-index: 110; display: flex; justify-content: flex-end; }
 .apply[hidden] { display: none; }
-.apply__scrim { position: absolute; inset: 0; background: rgba(23, 26, 31, 0.5); }
+.apply__scrim { position: absolute; inset: 0; background: var(--bg-overlay); }
 .apply__drawer {
   position: relative; display: flex; flex-direction: column; width: 100%; height: 100%;
   background: var(--bg-page); box-shadow: var(--shadow-raised);
@@ -18,9 +18,9 @@
 .stepper__line.is-done { background: var(--border-strong); }
 .step { display: flex; align-items: center; gap: var(--spacing-2); }
 .step__box { display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; background: var(--bg-page); border: 1px solid var(--border-default); font-family: var(--font-display); font-size: 14px; line-height: 1.3; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-secondary); }
-.step__box .icon { display: none; width: 14px; height: 14px; color: #fff; }
+.step__box .icon { display: none; width: 14px; height: 14px; color: var(--text-on-inverse); }
 .step__label { display: none; font-family: var(--font-display); font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-primary); }
-.step.is-current .step__box, .step.is-done .step__box { background: var(--action-primary); border-color: var(--border-strong); color: #fff; }
+.step.is-current .step__box, .step.is-done .step__box { background: var(--action-primary); border-color: var(--border-strong); color: var(--text-on-inverse); }
 .step.is-current .step__label { display: block; }
 .step.is-done .step__num { display: none; }
 .step.is-done .step__box .icon { display: block; }
@@ -45,14 +45,14 @@
 .chip__input { position: absolute; opacity: 0; inset: 0; margin: 0; }
 .chip__face { border-radius: var(--radius-s); display: flex; align-items: center; justify-content: center; height: 44px; padding-inline: var(--spacing-2); background: var(--bg-page); border: 1.5px solid var(--border-strong); font-family: var(--font-display); font-size: 14px; letter-spacing: 0.05em; text-transform: uppercase; cursor: pointer; }
 @media (hover: hover) { .chip__face:hover { box-shadow: var(--state-hover); } }
-.chip__input:checked + .chip__face { background: var(--action-primary); color: #fff; }
+.chip__input:checked + .chip__face { background: var(--action-primary); color: var(--text-on-inverse); }
 .chip__input:focus-visible + .chip__face { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
 .field__input--area { height: auto; min-height: 120px; resize: vertical; }
 .apply__step .check__text a { color: var(--text-accent); }
 
 /* Step 4 */
 .apply__step--sent { gap: var(--spacing-5); padding-top: var(--spacing-8); align-items: flex-start; }
-.apply__success { display: flex; align-items: center; justify-content: center; width: 64px; height: 64px; margin-bottom: var(--spacing-2); background: var(--action-primary); color: #fff; filter: drop-shadow(0 8px 12px rgba(44, 51, 58, 0.14)); }
+.apply__success { display: flex; align-items: center; justify-content: center; width: 64px; height: 64px; margin-bottom: var(--spacing-2); background: var(--action-primary); color: var(--text-on-inverse); filter: drop-shadow(0 8px 12px rgba(44, 51, 58, 0.14)); }
 .apply__success .icon { width: 28px; height: 28px; }
 .apply__sent-title { font-size: 26px; outline: none; }
 .apply__back-course { width: 100%; margin-top: var(--spacing-2); }

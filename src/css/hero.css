@@ -23,11 +23,11 @@
   background: var(--bg-page);
   box-shadow: var(--shadow-plate);
 }
-.hero__eyebrow { color: var(--text-tertiary); font-size: 14px; font-weight: 700; }
+.hero__eyebrow { color: var(--text-accent); font-size: 14px; font-weight: 700; }
 .hero__title { color: var(--text-primary); }
 .hero__lead { color: var(--text-secondary); font-weight: 500; }
 
-.hero__proof { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: var(--spacing-3); font-size: 14px; line-height: 1.45; color: var(--text-tertiary); }
+.hero__proof { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: var(--spacing-3); font-size: 14px; line-height: 1.45; color: var(--text-accent); }
 .hero__proof-extra { display: none; }
 
 .hero__cta { display: flex; flex-wrap: wrap; gap: var(--spacing-3); width: 100%; padding-top: var(--spacing-1); }
