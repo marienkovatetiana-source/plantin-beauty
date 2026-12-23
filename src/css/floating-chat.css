@@ -1,14 +1,26 @@
-/* Floating WhatsApp button */
+/* Floating WhatsApp button: a coral messenger icon without a box.
+   The icon rules are shared with the bottom bar on phones (sticky-bar.css). */
 .floating-chat {
   display: none; position: fixed; z-index: 40; right: var(--spacing-8); bottom: var(--spacing-10);
   align-items: center; justify-content: center; width: 64px; height: 64px;
-  background: transparent; border: 1.5px solid var(--action-primary); border-radius: var(--radius-s); transition: box-shadow 0.2s ease, background-color 0.2s ease;
+  background: transparent; border: 0; border-radius: var(--radius-s); transition: box-shadow 0.2s ease, background-color 0.2s ease;
 }
-.floating-chat .icon { width: 34px; height: 34px; color: var(--action-primary); }
-.floating-chat:hover { background-color: var(--decor-slab-light); box-shadow: none; }
-.floating-chat:active { background: var(--decor-slab-light); box-shadow: none; transform: scale(0.96); }
-.floating-chat:focus-visible { box-shadow: var(--state-pressed); outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.floating-chat .icon, .sticky-bar__chat .icon { display: none; }
+.floating-chat:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.floating-chat::before, .sticky-bar__chat::before {
+  content: ""; display: block; width: 40px; height: 40px; background-color: var(--accent-spark);
+  -webkit-mask: url("../images/icons/messenger.svg") center / contain no-repeat; mask: url("../images/icons/messenger.svg") center / contain no-repeat;
+}
+.sticky-bar__chat::before { width: 34px; height: 34px; }
+
+/* a light runs across the icon */
+.floating-chat:focus-visible::before, .sticky-bar__chat:focus-visible::before { background-image: linear-gradient(105deg, transparent 0%, transparent 30%, rgba(0, 25, 101, 0.95) 50%, transparent 70%, transparent 100%); background-size: 300% 100%; animation: btn-beam 1.6s ease-in-out infinite; }
+@media (hover: hover) { .floating-chat:hover::before, .sticky-bar__chat:hover::before { background-image: linear-gradient(105deg, transparent 0%, transparent 30%, rgba(0, 25, 101, 0.95) 50%, transparent 70%, transparent 100%); background-size: 300% 100%; animation: btn-beam 1.6s ease-in-out infinite; } }
 
 @media (min-width: 768px) {
   .floating-chat { display: flex; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .floating-chat:focus-visible::before, .sticky-bar__chat:focus-visible::before { animation: none; background-image: none; background-color: var(--accent-deep); }
+  @media (hover: hover) { .floating-chat:hover::before, .sticky-bar__chat:hover::before { animation: none; background-image: none; background-color: var(--accent-deep); } }
 }

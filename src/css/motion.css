@@ -8,12 +8,10 @@
 }
 
 /* ───────── Hover and state ───────── */
-.link-arrow, .cat-hero__crumbs a, .co__crumbs a, .cookie__settings, .site-header__phone,
-.info-row a, .footer__legal a, a.footer-col__line, .footer-social__link {
+.link-arrow, .cookie__settings, .footer-social__link {
   transition: color var(--motion-fast) ease, opacity var(--motion-fast) ease;
 }
 .site-nav__link { transition: color var(--motion-fast) ease; }
-.site-nav__link::after { transition: opacity var(--motion-fast) ease, background-color var(--motion-fast) ease; }
 .icon--chevron { transition: transform var(--motion-fast) ease; }
 .chip__face { transition: box-shadow var(--motion-fast) ease, background-color var(--motion-fast) ease, color var(--motion-fast) ease; }
 .field__input { transition: border-color var(--motion-fast) ease, box-shadow var(--motion-fast) ease; }

@@ -18,7 +18,7 @@
 .faq-item__toggle::before, .faq-item__toggle::after { content: ""; position: absolute; left: 50%; top: 50%; background: var(--accent-deep); transform: translate(-50%, -50%); }
 .faq-item__toggle::before { width: 14px; height: 1.5px; }
 .faq-item__toggle::after { width: 1.5px; height: 14px; }
-.faq-item__q:hover .faq-item__toggle { background: var(--decor-slab-light); }
+@media (hover: hover) { .faq-item__q:hover .faq-item__toggle { background: var(--decor-slab-light); border-color: var(--accent-deep); color: var(--accent-deep); } }
 
 .faq-item[open] { background: var(--decor-slab-light); border-bottom-color: transparent; }
 .faq-item[open] .faq-item__q { padding-bottom: var(--spacing-3); padding-top: var(--spacing-6); }
@@ -33,8 +33,7 @@
 .faq__help { display: flex; flex-direction: column; gap: var(--spacing-2); align-items: flex-start; margin-top: var(--spacing-8); padding: var(--spacing-6); background: var(--bg-inverse); color: var(--text-on-inverse); }
 .faq__help-title { font-family: var(--font-display); font-weight: 400; font-size: 18px; line-height: 1.3; letter-spacing: 0.05em; text-transform: uppercase; }
 .faq__help-text { font-size: 16px; line-height: 1.5; color: var(--text-on-inverse-muted); }
-.link-arrow--inverse { padding-block: var(--spacing-2) 0; color: var(--text-on-inverse); }
-.link-arrow--inverse:hover { color: var(--text-on-inverse-muted); }
+.link-arrow--inverse { padding-block: var(--spacing-2) 0; }
 
 @media (min-width: 768px) {
   .faq-item__more { display: inline; }

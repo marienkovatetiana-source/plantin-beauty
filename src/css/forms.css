@@ -9,10 +9,10 @@
   font-size: 16px; font-weight: 500; line-height: 1.5; color: var(--text-primary);
 }
 .field__input::placeholder { font-weight: 400; color: var(--text-secondary); opacity: 1; }
-.field__input:hover { border-color: var(--border-strong); }
+@media (hover: hover) { .field__input:hover { border-color: var(--border-strong); } }
 .field__input:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
-.field__help { font-size: 12px; line-height: 1.4; color: var(--text-tertiary); }
-.field__error { display: none; font-size: 12px; line-height: 1.4; color: var(--feedback-error); }
+.field__help { font-size: 13px; line-height: 1.4; color: var(--text-tertiary); }
+.field__error { display: none; font-size: 13px; line-height: 1.4; color: var(--feedback-error); }
 .field.is-invalid .field__input { border: 2px solid var(--feedback-error); padding: 11px 15px; }
 .field.is-invalid .field__error { display: block; }
 .field.is-invalid .field__help { display: none; }
@@ -20,7 +20,7 @@
 /* Choice option */
 .choices { display: flex; flex-direction: column; gap: var(--spacing-4); min-width: 0; padding: 0; border: 0; }
 .choice { border-radius: var(--radius-s); position: relative; display: flex; align-items: center; gap: var(--spacing-3); padding: var(--spacing-4); background: var(--bg-page); border: 1px solid var(--border-default); cursor: pointer; }
-.choice:hover { border-color: var(--border-strong); }
+@media (hover: hover) { .choice:hover { border-color: var(--border-strong); } }
 .choice__input { position: absolute; opacity: 0; width: 20px; height: 20px; margin: 0; }
 .choice__radio { flex: none; width: 20px; height: 20px; border: 1.5px solid var(--border-strong); border-radius: 50%; background: var(--bg-page); }
 .choice__text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }

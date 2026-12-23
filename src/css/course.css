@@ -43,7 +43,7 @@
 .course-incl .bullet-list { gap: 14px; }
 
 .payback { display: flex; flex-direction: column; gap: 10px; padding: var(--spacing-6) var(--spacing-5); background: var(--bg-surface); color: var(--text-primary); }
-.payback__label { font-family: var(--font-display); font-size: 12px; line-height: 1.3; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-secondary); }
+.payback__label { font-family: var(--font-display); font-size: 13px; line-height: 1.3; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-secondary); }
 .payback__title { font-family: var(--font-display); font-weight: 400; font-size: 26px; line-height: 1.18; letter-spacing: 0.05em; text-transform: uppercase; }
 .payback__text { font-size: 14px; line-height: 1.45; color: var(--text-secondary); }
 
@@ -55,7 +55,7 @@
   .payback { padding: var(--spacing-8); box-shadow: var(--shadow-plate); }
   .payback__title { font-size: 32px; }
   .payback__text { font-size: 16px; line-height: 1.5; }
-  .payback__label { font-size: 14px; }
+
 }
 
 @media (min-width: 1320px) {

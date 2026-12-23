@@ -10,7 +10,7 @@
 .visit__map .card-work__photo img { object-position: 50% 55%; }
 
 /* Book panel */
-.visit__panel { display: flex; flex-direction: column; gap: var(--spacing-1); padding: var(--spacing-6) var(--spacing-5); background: var(--bg-surface); }
+.visit__panel { display: flex; flex-direction: column; gap: var(--spacing-1); padding: var(--spacing-6) var(--spacing-5); background: var(--bg-surface); border: 1.5px solid var(--decor-slab-light); }
 .visit__panel-title { font-family: var(--font-display); font-weight: 400; font-size: 20px; line-height: 1.25; letter-spacing: 0.05em; text-transform: uppercase; }
 
 /* Info rows */
@@ -18,8 +18,7 @@
 .info-row { display: flex; align-items: baseline; gap: var(--spacing-4); padding: var(--spacing-3) var(--spacing-1); border-bottom: 1px solid var(--border-subtle); }
 .info-row dt { flex: none; width: 96px; font-family: var(--font-text); font-size: 13px; line-height: 1.4; letter-spacing: 0; text-transform: none; color: var(--text-secondary); }
 .info-row dd { flex: 1; min-width: 0; font-size: 16px; line-height: 1.5; }
-.info-row a { text-decoration: underline; text-underline-position: from-font; }
-.info-row a:hover { color: var(--text-accent); }
+.info-row a { color: var(--text-accent); }
 
 .visit__cta { display: flex; flex-direction: column; gap: var(--spacing-3); padding-top: var(--spacing-4); }
 .visit__cta .btn { width: 100%; }
@@ -49,10 +48,7 @@
   }
   .visit__map, .visit__panel { position: relative; z-index: 1; }
   .visit__map { --slab: 18px; width: 640px; height: 543px; }
-  .visit__panel {
-    width: 600px; margin: 42px 0 0 -40px; padding: 44px 48px 48px;
-    box-shadow: 0 8px 12px rgba(44, 51, 58, 0.14);
-  }
+  .visit__panel { width: 600px; margin: 42px 0 0 -40px; padding: 44px 48px 48px; box-shadow: 0 8px 12px rgba(44, 51, 58, 0.14); }
   .visit__panel-title { margin-bottom: 16px; }
   .visit__cta { padding-top: var(--spacing-6); }
 }

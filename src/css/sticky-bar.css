@@ -10,11 +10,8 @@
 .sticky-bar__chat {
   align-self: flex-end; margin-right: var(--spacing-4);
   display: flex; align-items: center; justify-content: center; width: 48px; height: 48px;
-  background: transparent; border: 1.5px solid var(--action-primary); border-radius: var(--radius-s);
-  transition: box-shadow 0.2s ease;
+  background: transparent; border: 0; border-radius: var(--radius-s);
 }
-.sticky-bar__chat .icon { width: 30px; height: 30px; color: var(--action-primary); }
-.sticky-bar__chat:hover { background: var(--decor-slab-light); }
 .sticky-bar__chat:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
 
 .sticky-bar__bar { padding: var(--spacing-3) var(--spacing-4); background: var(--bg-page); border-top: 1px solid var(--border-subtle); }

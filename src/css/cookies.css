@@ -12,7 +12,7 @@
 .cookie__accept { order: 1; }
 .cookie__necessary { order: 2; }
 .cookie__settings { background: none; cursor: pointer; }
-.cookie__settings:hover { color: var(--text-accent); }
+@media (hover: hover) { .cookie__settings:hover { color: var(--text-accent); } }
 
 @media (min-width: 768px) {
   .cookie { left: var(--spacing-10); right: var(--spacing-10); bottom: var(--spacing-6); flex-direction: row; align-items: center; gap: var(--spacing-8); }

@@ -39,7 +39,7 @@ vite.config.js      build setup, sitemap and robots.txt generation
 
 ## Design system
 
-Colours, type, spacing and corner radii are defined as CSS custom properties in `src/css/tokens.css` and mirror the variables in the Figma file. The palette is limited to greys, a navy, a periwinkle family and a single raspberry accent. Headings and labels use Anonymous Pro, body text uses Inter (both self-hosted).
+Colours, type, spacing and corner radii are defined as CSS custom properties in `src/css/tokens.css` and mirror the variables in the Figma file. The palette is limited to greys, a navy, a periwinkle family and a single coral accent. Headings and labels use Anonymous Pro, body text uses Inter (both self-hosted).
 
 ## SEO and sharing
 

@@ -9,14 +9,14 @@
   -webkit-mask: url("../images/to-top.svg") center / contain no-repeat; mask: url("../images/to-top.svg") center / contain no-repeat;
 }
 .to-top.is-visible { opacity: 1; visibility: visible; pointer-events: auto; transform: none; transition: opacity 0.25s ease, transform 0.25s ease, visibility 0s; }
-.to-top:hover .to-top__mark, .to-top:focus-visible .to-top__mark {
-  background-image: linear-gradient(0deg, transparent 0%, transparent 35%, rgba(0, 25, 101, 0.95) 50%, transparent 65%, transparent 100%);
-  background-size: 100% 300%;
-  animation: to-top-beam 1.4s ease-in-out infinite;
-}
+.to-top:focus-visible .to-top__mark { background-image: linear-gradient(0deg, transparent 0%, transparent 35%, rgba(0, 25, 101, 0.95) 50%, transparent 65%, transparent 100%); background-size: 100% 300%; animation: to-top-beam 1.4s ease-in-out infinite; }
+@media (hover: hover) { .to-top:hover .to-top__mark { background-image: linear-gradient(0deg, transparent 0%, transparent 35%, rgba(0, 25, 101, 0.95) 50%, transparent 65%, transparent 100%); background-size: 100% 300%; animation: to-top-beam 1.4s ease-in-out infinite; } }
 @keyframes to-top-beam { from { background-position: 0 0; } to { background-position: 0 100%; } }
 .to-top:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; border-radius: var(--radius-s); }
-@media (prefers-reduced-motion: reduce) { .to-top:hover .to-top__mark, .to-top:focus-visible .to-top__mark { animation: none; background-image: none; background-color: var(--accent-deep); } }
+@media (prefers-reduced-motion: reduce) {
+  .to-top:focus-visible .to-top__mark { animation: none; background-image: none; background-color: var(--accent-deep); }
+  @media (hover: hover) { .to-top:hover .to-top__mark { animation: none; background-image: none; background-color: var(--accent-deep); } }
+}
 
 /* Tablet + desktop */
 .to-top--float { display: none; position: fixed; z-index: 40; right: calc(var(--spacing-8) + 8px); bottom: calc(var(--spacing-10) + 64px + 8px); }
