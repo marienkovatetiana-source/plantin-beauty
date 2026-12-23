@@ -22,7 +22,7 @@
 
 .visit__cta { display: flex; flex-direction: column; gap: var(--spacing-3); padding-top: var(--spacing-4); }
 .visit__cta .btn { width: 100%; }
-.visit__note { font-size: 14px; line-height: 1.45; color: var(--text-secondary); }
+.visit__note { margin-top: var(--spacing-3); font-size: 14px; line-height: 1.45; color: var(--text-secondary); }
 
 @media (min-width: 768px) {
   .visit { padding-block: 72px; }
