@@ -10,10 +10,17 @@
     "dev": "vite",
     "prebuild": "npm run images && npm run icons",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "prestorybook": "npm run images && npm run icons",
+    "prebuild-storybook": "npm run images && npm run icons"
   },
   "devDependencies": {
+    "@storybook/addon-docs": "^11.1.0",
+    "@storybook/html-vite": "^11.1.0",
     "sharp": "^0.35.5",
+    "storybook": "^11.1.0",
     "vite": "^8.3.7",
     "vite-plugin-handlebars": "^2.0.3"
   },
