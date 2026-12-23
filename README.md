@@ -41,6 +41,8 @@ vite.config.js      build setup, sitemap and robots.txt generation
 
 Colours, type, spacing and corner radii are defined as CSS custom properties in `src/css/tokens.css` and mirror the variables in the Figma file. The palette is limited to greys, a navy, a periwinkle family and a single coral accent. Headings and labels use Anonymous Pro, body text uses Inter (both self-hosted).
 
+Storybook with the tokens and main components: https://marienkovatetiana-source.github.io/plantin-beauty/storybook/ (locally: `npm run storybook`).
+
 ## SEO and sharing
 
 Each page has its own title, description and keywords, a canonical link, Open Graph and Twitter tags. The home page adds structured data for a local business. Checkout and confirmation pages are marked `noindex`. A sitemap and `robots.txt` are generated at build time, and the site address is read from the `SITE_URL` environment variable.

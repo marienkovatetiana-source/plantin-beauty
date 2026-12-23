@@ -27,6 +27,8 @@ jobs:
       - run: npm run build
         env:
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+      # Storybook is published next to the site, at /storybook/
+      - run: npm run build-storybook -- --output-dir dist/storybook
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
